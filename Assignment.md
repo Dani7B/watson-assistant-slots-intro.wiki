@@ -1,6 +1,6 @@
 You can use the files in this repository to prepare for your assignment.
 
-Following the steps described [here](https://github.com/Dani7B/watson-assistant-slots-intro/blob/master/doc/source/local.md) and in the [README](https://github.com/Dani7B/watson-assistant-slots-intro/blob/master/README.md) will get you a running application that uses Watson Assistant as backend for conversations.
+Following the steps described [here](https://github.com/Dani7B/watson-assistant-slots-intro/blob/master/doc/source/local.md) and in the [README](https://github.com/Dani7B/watson-assistant-slots-intro/blob/master/README.md) will get you a running application that uses Watson Assistant as backend for conversations. Please, remember to fork this project into your Github account so that you can start editing and working on it. Feel free to add me to your project if you need help.
 
 ## Goal
 Your main task will be to study the material and demonstrate the application to us, possibly discussing how the chatbot can answer the questions and take a pizza order.
