@@ -17,4 +17,5 @@ You can refer to [this documentation](https://cloud.ibm.com/docs/assistant?topic
 If you intend to get the extra credit, manage your time wisely.
 
 ## Setup issues
-If you have issue in requesting and IBM Cloud account or creating a Watson Assistant service, reach out for help 
+If you have issue in requesting and IBM Cloud account or creating a Watson Assistant service, reach out for help.
+You might add me (@Dani7B) to your project as a collaborator or send me an e-mail (my address is available in my profile).
